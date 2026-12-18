@@ -1,51 +1,79 @@
-# Gabriel Vaz · Portfolio
+<div align="center">
 
-Personal portfolio of Gabriel Vaz Franco, AI Engineer / Forward Deployed Engineer.
-Static site (HTML, CSS and a little JavaScript). No build step.
+# Gabriel Vaz
 
-## Pages
+**AI Engineer · Forward Deployed Engineer · Software Engineer**
 
-| File | Page |
-| --- | --- |
-| `index.html` | Home |
-| `projects.html` | Projects |
-| `about.html` | About |
-| `career.html` | Career |
-| `certifications.html` | Courses, languages and certifications |
+São Paulo, Brazil · Open to remote work and relocation to Europe
+
+[**View the live site**](https://vazc0-0.github.io/Portf-lio/) · [LinkedIn](https://www.linkedin.com/in/gabriel-vaz-franco) · [Download CV](assets/Gabriel-Vaz-Franco-CV.pdf)
+
+<br>
+
+<img src="assets/preview.jpg" alt="Portfolio home page" width="900">
+
+</div>
+
+---
+
+## About
+
+I build AI agents and cloud automations that run inside real business workflows, from Azure Logic Apps to cost reports and Python ETL pipelines. I like working the way a forward deployed engineer does: close to the team that uses the product, from the first discovery call to production.
+
+This repository is the source of my personal portfolio. It brings together my projects, career, certifications and CV in one place.
+
+## Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [HubFinOps](https://github.com/Vazc0-0/hubfinops) | A hub of AI agents on a local LLM that reports cloud costs, documents Azure Logic Apps and triages Grafana alerts. Company data never leaves the network. | Python, Docker, local LLM, Grafana, Azure |
+| [LinkedIn Agent Hub](https://github.com/Vazc0-0/linkedin-agent-hub) | A team of agents that drafts posts in your voice, improves your profile and suggests the right recruiters to connect with. | Python, LLM agents, prompt pipelines |
+| [Naval Combat](https://github.com/Vazc0-0/sistema_de_combate_naval) | A naval control panel with a real-time radar, comms console and sound alerts, backed by a Python REST API that encrypts messages. | Python, JavaScript, REST |
+| [Email signatures](https://github.com/Vazc0-0/gerador-assinatura-email-cobasi1) | On-brand email signatures for staff at a national retail chain, made in seconds. | HTML, JavaScript |
+
+## Site features
+
+- Five pages: Home, Projects, About, Career and Certifications
+- English and Portuguese, switched with one click and remembered between visits
+- Live São Paulo clock, so recruiters in Europe can see my local time
+- CV available for downloadd
+- Responsive layout that works on phones
+- No framework and no build step: plain HTML, CSS and JavaScript
+
+## Built with
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=githubpages&logoColor=white)
+
+## Run locally
+
+```bash
+git clone https://github.com/Vazc0-0/Portf-lio.git
+cd Portf-lio
+python -m http.server 8000
+```
+
+Then open http://localhost:8000. You can also just open `index.html` in a browser.
 
 ## Structure
 
 ```
+index.html            Home
+projects.html         Projects
+about.html            About
+career.html           Career
+certifications.html   Courses, languages and certifications
 assets/
-  site.css                    styles for every page
-  site.js                     EN/PT switch and the live clock
-  i18n.js                     Portuguese texts (English is in the HTML)
-  img/                        project screenshots
-  gabriel.jpg                 profile photo
-  Gabriel-Vaz-Franco-CV.pdf   CV offered for download
-  favicon.svg
+  site.css            Styles
+  site.js             Language switch and clock
+  i18n.js             Portuguese texts
+  img/                Project screenshots
 ```
 
-## Editing texts
+To change a text, edit the English version in the HTML file. Each translated element has a `data-i` key; the Portuguese version of that key is in `assets/i18n.js`.
 
-- English: edit the text directly in the `.html` file.
-- Portuguese: every translated element has a `data-i="kNN"` attribute. Find the same key in `assets/i18n.js` and edit it there.
+## Contact
 
-## Run locally
-
-Open `index.html` in the browser, or serve the folder:
-
-```
-python -m http.server 8000
-```
-
-Then open http://localhost:8000.
-
-## Publish on GitHub Pages
-
-1. Create a repository, for example `portfolio` (or `Vazc0-0.github.io` to get the address `https://vazc0-0.github.io`).
-2. Upload every file in this folder to the root of the repository (keep the `assets` folder).
-3. In the repository go to **Settings > Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-4. After a minute the site is live at `https://vazc0-0.github.io/portfolio/` (or `https://vazc0-0.github.io` for the special repository name).
-
-It also works on Vercel or Netlify: import the repository, no build command, output folder = root.
+The quickest way to reach me is through [LinkedIn](https://www.linkedin.com/in/gabriel-vaz-franco) or the contact links on the [site](https://vazc0-0.github.io/Portf-lio/).
