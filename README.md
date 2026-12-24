@@ -26,8 +26,12 @@ This repository is the source of my personal portfolio. It brings together my pr
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [Jarvis](https://github.com/Vazc0-0/Jarvis) | A voice assistant for Windows, in Brazilian Portuguese, that only obeys its owner's face and voice. It controls the PC, remembers you in Obsidian and gives daily briefings. | Python, Claude API, sherpa-onnx, OpenCV, PySide6 |
 | [HubFinOps](https://github.com/Vazc0-0/hubfinops) | A hub of AI agents on a local LLM that reports cloud costs, documents Azure Logic Apps and triages Grafana alerts. Company data never leaves the network. | Python, Docker, local LLM, Grafana, Azure |
 | [LinkedIn Agent Hub](https://github.com/Vazc0-0/linkedin-agent-hub) | A team of agents that drafts posts in your voice, improves your profile and suggests the right recruiters to connect with. | Python, LLM agents, prompt pipelines |
+| [AlterMe](https://github.com/Vazc0-0/alterme) | A multi-agent assistant that runs my routine through its own Android app, with six specialist agents and approval before anything reaches Google Calendar. | Python, FastAPI, Expo, Gemini |
+| Grafana automation | Reads metrics and alerts from Grafana, groups the noise by service and turns it into a clear summary for the team. | Python, Grafana, APIs |
+| [EuroPulse](https://github.com/Vazc0-0/europulse) | A data pipeline for Eurostat statistics with immutable bronze snapshots, dbt models in DuckDB and a gold layer for an API, dashboard and AI. Work in progress. | Python, dbt, DuckDB, Airflow |
 | [Naval Combat](https://github.com/Vazc0-0/sistema_de_combate_naval) | A naval control panel with a real-time radar, comms console and sound alerts, backed by a Python REST API that encrypts messages. | Python, JavaScript, REST |
 | [Email signatures](https://github.com/Vazc0-0/gerador-assinatura-email-cobasi1) | On-brand email signatures for staff at a national retail chain, made in seconds. | HTML, JavaScript |
 

@@ -16,6 +16,8 @@ let saved = 'en';
 try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
 if (saved === 'pt') set('pt');
 const fmt = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' });
+const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelectorAll('video.wimg').forEach(v => { if (!mq.matches) { v.autoplay = true; v.play().catch(() => {}); } });
 const tick = () => document.querySelectorAll('.clock').forEach(c => c.textContent = fmt.format(new Date()));
 tick(); setInterval(tick, 15000);
 }
